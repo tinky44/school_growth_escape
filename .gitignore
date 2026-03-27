@@ -10,3 +10,6 @@
 # OS/editor noise
 .DS_Store
 Thumbs.db
+
+# Local AI settings
+.claude/settings.local.json

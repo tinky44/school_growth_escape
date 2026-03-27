@@ -1,0 +1,12 @@
+# Godot generated data (cache/import/editor state)
+**/.godot/
+**/.import/
+**/export_presets.cfg
+
+# Godot C# / Mono generated files
+**/.mono/
+**/mono_crash.*.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

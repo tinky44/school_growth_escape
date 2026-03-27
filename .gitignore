@@ -13,3 +13,9 @@ Thumbs.db
 
 # Local AI settings
 .claude/settings.local.json
+
+# Local-only files (all tools)
+.local
+.local.*
+*.local
+*.local.*
